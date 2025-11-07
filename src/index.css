@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --black: #252525;
+  --purple: #6c63ff;
+  --white: #f7f7f7;
+  --font-family: "Kanit", sans-serif;
+  --font-second-family: "Inter", sans-serif;
+  --font-third-family: "Raleway", sans-serif;
+  --font-font3: "Inria Serif", sans-serif;
+}
